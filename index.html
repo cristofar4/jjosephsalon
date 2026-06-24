@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#14100D" />
+  <title>J. Joseph Salon | Upscale Hair Salons Across Tampa Bay</title>
+  <meta name="description" content="J. Joseph Salon is an award winning collection of upscale hair salons across Tampa Bay. Master stylists craft color, cuts, balayage, extensions, and smoothing treatments in a warm European setting. An elite Redken salon." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="J. Joseph Salon | Tampa Bay" />
+  <meta property="og:description" content="Award winning upscale hair salons across Tampa Bay. Color, cuts, balayage, and extensions by master stylists." />
+  <meta property="og:image" content="assets/img/salon-interior-warm.jpg" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 120 120" width="120" height="120">
+        <path class="pl-stroke" d="M78 22 V74 a20 20 0 0 1 -40 0" fill="none" />
+        <path class="pl-stroke" d="M52 22 H92" fill="none" />
+      </svg>
+      <span class="preloader__word">J. JOSEPH SALON</span>
+      <span class="preloader__count"><i id="plCount">0</i><em>%</em></span>
+    </div>
+  </div>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" data-scroll aria-label="J. Joseph Salon home">
+        <span class="nav__logo-mark">JJ</span>
+        <span class="nav__logo-text">J. Joseph <em>Salon</em></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about" data-scroll>About</a>
+        <a href="#services" data-scroll>Services</a>
+        <a href="#lookbook" data-scroll>Lookbook</a>
+        <a href="#team" data-scroll>Stylists</a>
+        <a href="#locations" data-scroll>Locations</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="tel:+18132356848" class="nav__phone" data-magnetic>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.24 1z" fill="currentColor"/></svg>
+          <span>(813) 235 6848</span>
+        </a>
+        <a href="#book" class="btn btn--gold nav__book" data-scroll data-magnetic>Book Now</a>
+        <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen mobile menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__bg"></div>
+    <nav class="menu__nav" aria-label="Mobile">
+      <a href="#about" data-scroll class="menu__link"><i>01</i> About</a>
+      <a href="#services" data-scroll class="menu__link"><i>02</i> Services</a>
+      <a href="#lookbook" data-scroll class="menu__link"><i>03</i> Lookbook</a>
+      <a href="#team" data-scroll class="menu__link"><i>04</i> Stylists</a>
+      <a href="#locations" data-scroll class="menu__link"><i>05</i> Locations</a>
+      <a href="#book" data-scroll class="menu__link"><i>06</i> Book Now</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="tel:+18132356848">(813) 235 6848</a>
+      <span>Tampa Bay, Florida</span>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+               poster="assets/img/salon-interior-warm.jpg">
+          <source src="assets/video/hero.mp4" type="video/mp4" />
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-hairdresser-cutting-the-hair-of-a-client-43730-large.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal-line"><span>Tampa Bay</span> <i>&#9670;</i> <span>Elite Redken Salon</span></p>
+        <h1 class="hero__title">
+          <span class="line"><span>The Art of</span></span>
+          <span class="line"><span>Beautiful <em>Hair</em></span></span>
+        </h1>
+        <p class="hero__sub reveal-line">An award winning collection of upscale salons where master stylists craft color, cuts, and quiet confidence in a warm European setting.</p>
+        <div class="hero__cta reveal-line">
+          <a href="#book" class="btn btn--gold" data-scroll data-magnetic>Book an Appointment</a>
+          <a href="#services" class="btn btn--ghost" data-scroll data-magnetic>Explore Services</a>
+        </div>
+      </div>
+
+      <div class="hero__badges">
+        <div class="badge"><b>Best Hair Salon</b><span>Tampa A List</span></div>
+        <div class="badge"><b>Best Hair Color</b><span>Tampa A List</span></div>
+        <div class="badge"><b>5 Locations</b><span>Across Tampa Bay</span></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Precision Cuts <i>&#10022;</i> Expert Color <i>&#10022;</i> Balayage <i>&#10022;</i> Hair Extensions <i>&#10022;</i> Keratin Smoothing <i>&#10022;</i> Redken <i>&#10022;</i> Pureology <i>&#10022;</i> Bridal Styling <i>&#10022;</i></span>
+        <span>Precision Cuts <i>&#10022;</i> Expert Color <i>&#10022;</i> Balayage <i>&#10022;</i> Hair Extensions <i>&#10022;</i> Keratin Smoothing <i>&#10022;</i> Redken <i>&#10022;</i> Pureology <i>&#10022;</i> Bridal Styling <i>&#10022;</i></span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__media">
+        <figure class="about__img about__img--main" data-parallax data-parallax-speed="0.12">
+          <img src="assets/img/salon-interior-airy.webp" alt="Sunlit interior of J. Joseph Salon with gold framed mirrors and styling chairs" loading="lazy" />
+        </figure>
+        <figure class="about__img about__img--sub" data-parallax data-parallax-speed="-0.16">
+          <img src="assets/img/salon-interior-bright.webp" alt="Bright modern styling floor at J. Joseph Salon" loading="lazy" />
+        </figure>
+        <div class="about__seal" data-parallax data-parallax-speed="0.05">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><path id="circlePath" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" /></defs>
+            <text><textPath href="#circlePath">Established in Tampa Bay &#9670; Elite Redken Salon &#9670; </textPath></text>
+          </svg>
+          <span class="about__seal-core">JJ</span>
+        </div>
+      </div>
+
+      <div class="about__body">
+        <p class="eyebrow" data-reveal>Our Story</p>
+        <h2 class="h2" data-reveal>Beauty crafted with passion and precision.</h2>
+        <p class="lead" data-reveal>J. Joseph Salon began with a simple belief, that everyone deserves to feel beautiful. Founded by celebrity stylist Roy Naccour, known to television audiences for his signature Monday Makeovers, our salons have become the trusted home for color and style across Tampa Bay.</p>
+        <p class="muted" data-reveal>Every stylist is handpicked for artistry, skill, and a genuine love of the craft. As an elite Redken salon, we pair world class products with a warm, welcoming European atmosphere, so your visit feels less like an appointment and more like an escape.</p>
+
+        <div class="signature" data-reveal>
+          <span class="signature__name">Roy Naccour</span>
+          <span class="signature__role">Founder and Creative Director</span>
+        </div>
+
+        <div class="stats" data-reveal>
+          <div class="stat"><b><span data-count="20">0</span>+</b><span>Years of artistry</span></div>
+          <div class="stat"><b><span data-count="5">0</span></b><span>Tampa Bay locations</span></div>
+          <div class="stat"><b><span data-count="40">0</span>+</b><span>Master stylists</span></div>
+          <div class="stat"><b><span data-count="49">0</span><i>k</i></b><span>Happy guests</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+      <div class="services__head">
+        <p class="eyebrow" data-reveal>The Experience</p>
+        <h2 class="h2" data-reveal>Services designed around <em>you</em>.</h2>
+        <p class="muted services__intro" data-reveal>From a fresh precision cut to a full color transformation, every service is personalized to your features, your lifestyle, and the look you have always wanted.</p>
+      </div>
+
+      <div class="services__layout">
+        <div class="services__list" id="serviceList">
+          <a class="srv is-active" href="#book" data-scroll data-img="0" data-reveal>
+            <span class="srv__idx">01</span>
+            <span class="srv__main">
+              <span class="srv__name">Precision Cuts</span>
+              <span class="srv__desc">Tailored cuts that move with you and grow out beautifully.</span>
+            </span>
+            <span class="srv__price">from $45</span>
+            <span class="srv__arrow">&#8599;</span>
+          </a>
+          <a class="srv" href="#book" data-scroll data-img="1" data-reveal>
+            <span class="srv__idx">02</span>
+            <span class="srv__main">
+              <span class="srv__name">Color and Highlights</span>
+              <span class="srv__desc">Award winning, dimensional color built around your features.</span>
+            </span>
+            <span class="srv__price">from $90</span>
+            <span class="srv__arrow">&#8599;</span>
+          </a>
+          <a class="srv" href="#book" data-scroll data-img="2" data-reveal>
+            <span class="srv__idx">03</span>
+            <span class="srv__main">
+              <span class="srv__name">Balayage and Babylights</span>
+              <span class="srv__desc">Hand painted, sun kissed color with a soft, natural grow out.</span>
+            </span>
+            <span class="srv__price">from $150</span>
+            <span class="srv__arrow">&#8599;</span>
+          </a>
+          <a class="srv" href="#book" data-scroll data-img="0" data-reveal>
+            <span class="srv__idx">04</span>
+            <span class="srv__main">
+              <span class="srv__name">Hair Extensions</span>
+              <span class="srv__desc">Length and volume you will love, applied by certified specialists.</span>
+            </span>
+            <span class="srv__price">from $250</span>
+            <span class="srv__arrow">&#8599;</span>
+          </a>
+          <a class="srv" href="#book" data-scroll data-img="1" data-reveal>
+            <span class="srv__idx">05</span>
+            <span class="srv__main">
+              <span class="srv__name">Keratin Smoothing</span>
+              <span class="srv__desc">Frizz free, glassy smooth hair that lasts for months.</span>
+            </span>
+            <span class="srv__price">from $200</span>
+            <span class="srv__arrow">&#8599;</span>
+          </a>
+          <a class="srv" href="#book" data-scroll data-img="2" data-reveal>
+            <span class="srv__idx">06</span>
+            <span class="srv__main">
+              <span class="srv__name">Bridal and Events</span>
+              <span class="srv__desc">Flawless styling for the moments that matter most.</span>
+            </span>
+            <span class="srv__price">by consult</span>
+            <span class="srv__arrow">&#8599;</span>
+          </a>
+        </div>
+
+        <aside class="services__preview" aria-hidden="true">
+          <div class="services__preview-inner">
+            <figure class="srv-img is-active"><img src="assets/img/salon-interior-warm.jpg" alt="" /></figure>
+            <figure class="srv-img"><img src="assets/img/salon-interior-airy.webp" alt="" /></figure>
+            <figure class="srv-img"><img src="assets/img/salon-interior-bright.webp" alt="" /></figure>
+            <div class="services__preview-label"><span>Redken</span><i>&#9670;</i><span>Pureology</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LOOKBOOK / GALLERY -->
+    <section class="lookbook section" id="lookbook">
+      <div class="lookbook__head">
+        <p class="eyebrow" data-reveal>The Lookbook</p>
+        <h2 class="h2" data-reveal>A few of our favourite <em>transformations</em>.</h2>
+      </div>
+
+      <div class="gallery">
+        <figure class="tile tile--tall" data-parallax data-parallax-speed="0.06" data-reveal>
+          <img loading="lazy" alt="Dimensional blonde balayage" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" onerror="this.closest('.tile').classList.add('img-failed')" />
+          <figcaption><b>Dimensional Blonde</b><span>Balayage</span></figcaption>
+        </figure>
+        <figure class="tile" data-reveal>
+          <img loading="lazy" alt="Rich glossy brunette colour" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700&q=80" onerror="this.closest('.tile').classList.add('img-failed')" />
+          <figcaption><b>Glass Brunette</b><span>Colour</span></figcaption>
+        </figure>
+        <figure class="tile" data-parallax data-parallax-speed="0.04" data-reveal>
+          <img loading="lazy" alt="The styling floor at J. Joseph Salon" src="assets/img/salon-interior-airy.webp" />
+          <figcaption><b>The Studio</b><span>Tampa Bay</span></figcaption>
+        </figure>
+        <figure class="tile tile--wide" data-parallax data-parallax-speed="-0.05" data-reveal>
+          <img loading="lazy" alt="Warm interior of J. Joseph Salon" src="assets/img/salon-interior-warm.jpg" />
+          <figcaption><b>The Salon</b><span>Tampa Bay</span></figcaption>
+        </figure>
+        <figure class="tile" data-reveal>
+          <img loading="lazy" alt="Lived in copper colour" src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=700&q=80" onerror="this.closest('.tile').classList.add('img-failed')" />
+          <figcaption><b>Lived In Copper</b><span>Colour</span></figcaption>
+        </figure>
+        <figure class="tile tile--tall" data-parallax data-parallax-speed="0.08" data-reveal>
+          <img loading="lazy" alt="Soft event styling" src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80" onerror="this.closest('.tile').classList.add('img-failed')" />
+          <figcaption><b>Bridal Updo</b><span>Events</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team section" id="team">
+      <div class="team__head">
+        <p class="eyebrow" data-reveal>The Artists</p>
+        <h2 class="h2" data-reveal>Meet the hands behind <em>the magic</em>.</h2>
+        <p class="muted team__intro" data-reveal>Handpicked for skill, artistry, and warmth. Certified by J. Joseph Salon and trained in the latest Redken techniques.</p>
+      </div>
+
+      <div class="team__grid">
+        <article class="member" data-reveal>
+          <div class="member__photo" data-initials="RN"></div>
+          <h3>Roy Naccour</h3>
+          <p class="member__role">Founder and Creative Director</p>
+          <p class="member__spec">Editorial color and total transformations</p>
+          <a href="#book" class="member__book" data-scroll>Book with Roy &#8599;</a>
+        </article>
+        <article class="member" data-reveal>
+          <div class="member__photo" data-initials="AM"></div>
+          <h3>Amanda</h3>
+          <p class="member__role">Master Colorist</p>
+          <p class="member__spec">Balayage, blondes, and dimensional color</p>
+          <a href="#book" class="member__book" data-scroll>Book with Amanda &#8599;</a>
+        </article>
+        <article class="member" data-reveal>
+          <div class="member__photo" data-initials="JS"></div>
+          <h3>Jennifer</h3>
+          <p class="member__role">Senior Stylist</p>
+          <p class="member__spec">Precision cutting and sleek styling</p>
+          <a href="#book" class="member__book" data-scroll>Book with Jennifer &#8599;</a>
+        </article>
+        <article class="member" data-reveal>
+          <div class="member__photo" data-initials="JR"></div>
+          <h3>Jeremy</h3>
+          <p class="member__role">Extension Specialist</p>
+          <p class="member__spec">Length, volume, and natural blends</p>
+          <a href="#book" class="member__book" data-scroll>Book with Jeremy &#8599;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="quotes section" id="quotes">
+      <div class="quotes__inner">
+        <span class="quotes__mark">&#8220;</span>
+        <div class="quotes__viewport">
+          <blockquote class="quote is-active">
+            <p>Roy gave me the best cut and color of my life. The whole team is warm, talented, and genuinely professional.</p>
+            <cite>Danielle R. <i>&#9670;</i> Lutz</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>Amanda is a true artist. My blonde has never looked so natural and so dimensional. I will never go anywhere else.</p>
+            <cite>Marissa T. <i>&#9670;</i> Tampa</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>The salon is gorgeous, calm, and welcoming. I leave feeling like the very best version of myself every single time.</p>
+            <cite>Hannah L. <i>&#9670;</i> Land O' Lakes</cite>
+          </blockquote>
+        </div>
+        <div class="quotes__dots" id="quoteDots">
+          <button class="is-active" aria-label="Quote 1"></button>
+          <button aria-label="Quote 2"></button>
+          <button aria-label="Quote 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATIONS -->
+    <section class="locations section" id="locations">
+      <div class="locations__head">
+        <p class="eyebrow" data-reveal>Find Us</p>
+        <h2 class="h2" data-reveal>Five homes across <em>Tampa Bay</em>.</h2>
+        <p class="muted" data-reveal>Open seven days a week. Monday 9a to 6p, Tuesday to Friday 9a to 8p, Saturday 9a to 6p, Sunday 11a to 5p.</p>
+      </div>
+
+      <div class="locations__grid">
+        <a class="loc" data-reveal data-magnetic href="https://maps.google.com/?q=18861+State+Rd+54+Lutz+FL+33558" target="_blank" rel="noopener">
+          <h3>Lutz</h3>
+          <p>18861 State Rd 54<br/>Lutz, FL 33558</p>
+          <span class="loc__link">Get directions &#8599;</span>
+        </a>
+        <a class="loc" data-reveal data-magnetic href="https://maps.google.com/?q=8616+Citrus+Park+Dr+Tampa+FL+33625" target="_blank" rel="noopener">
+          <h3>Tampa</h3>
+          <p>8616 Citrus Park Dr<br/>Tampa, FL 33625</p>
+          <span class="loc__link">Get directions &#8599;</span>
+        </a>
+        <a class="loc" data-reveal data-magnetic href="https://maps.google.com/?q=5132+Land+O+Lakes+Blvd+Land+O+Lakes+FL+34639" target="_blank" rel="noopener">
+          <h3>Land O' Lakes</h3>
+          <p>5132 Land O' Lakes Blvd<br/>Land O' Lakes, FL 34639</p>
+          <span class="loc__link">Get directions &#8599;</span>
+        </a>
+        <a class="loc" data-reveal data-magnetic href="https://maps.google.com/?q=13541+State+Rd+54+Odessa+FL+33556" target="_blank" rel="noopener">
+          <h3>Odessa</h3>
+          <p>13541 State Rd 54<br/>Odessa, FL 33556</p>
+          <span class="loc__link">Get directions &#8599;</span>
+        </a>
+        <a class="loc loc--feature" data-reveal data-magnetic href="https://maps.google.com/?q=Starkey+Ranch+Town+Square+Odessa+FL" target="_blank" rel="noopener">
+          <h3>Starkey Ranch</h3>
+          <p>Starkey Ranch Town Square<br/>Odessa, FL 34655</p>
+          <span class="loc__link">Get directions &#8599;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- BOOK / CTA + FORM -->
+    <section class="book section" id="book">
+      <div class="book__bg" data-parallax data-parallax-speed="0.1"></div>
+      <div class="book__inner">
+        <div class="book__copy">
+          <p class="eyebrow" data-reveal>Ready when you are</p>
+          <h2 class="h2" data-reveal>Ready for your <em>transformation</em>?</h2>
+          <p class="muted" data-reveal>Reserve your chair in moments. Tell us a little about the look you are after and your preferred location, and our team will be in touch to confirm.</p>
+          <div class="book__phone" data-reveal>
+            <a href="tel:+18132356848" class="btn btn--gold" data-magnetic>Call (813) 235 6848</a>
+            <span>or send a request below</span>
+          </div>
+        </div>
+
+        <form class="book__form" id="bookForm" data-endpoint="" novalidate data-reveal>
+          <div class="field">
+            <input type="text" id="bf-name" name="name" required placeholder=" " autocomplete="name" />
+            <label for="bf-name">Full name</label>
+          </div>
+          <div class="field field--half">
+            <input type="tel" id="bf-phone" name="phone" required placeholder=" " autocomplete="tel" />
+            <label for="bf-phone">Phone</label>
+          </div>
+          <div class="field field--half">
+            <input type="email" id="bf-email" name="email" placeholder=" " autocomplete="email" />
+            <label for="bf-email">Email</label>
+          </div>
+          <div class="field field--half">
+            <select id="bf-loc" name="location" required>
+              <option value="" selected disabled>Location</option>
+              <option>Lutz</option><option>Tampa</option><option>Land O' Lakes</option>
+              <option>Odessa</option><option>Starkey Ranch</option>
+            </select>
+          </div>
+          <div class="field field--half">
+            <select id="bf-srv" name="service" required>
+              <option value="" selected disabled>Service</option>
+              <option>Precision Cut</option><option>Color and Highlights</option>
+              <option>Balayage</option><option>Hair Extensions</option>
+              <option>Keratin Smoothing</option><option>Bridal and Events</option>
+            </select>
+          </div>
+          <div class="field">
+            <textarea id="bf-note" name="notes" rows="2" placeholder=" "></textarea>
+            <label for="bf-note">Tell us about your dream look</label>
+          </div>
+          <button type="submit" class="btn btn--gold btn--block" data-magnetic>Request Appointment</button>
+          <p class="book__status" id="bookStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="footer__logo" data-scroll><span>JJ</span> J. Joseph <em>Salon</em></a>
+        <p>Upscale hair salons across Tampa Bay. Color, cuts, and confidence, crafted by master stylists in a warm European setting.</p>
+        <div class="footer__socials">
+          <a href="https://www.facebook.com/JJosephSalon/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M13 22v-8h3l.5-3.5H13V8.2c0-1 .3-1.7 1.8-1.7H17V3.4A26 26 0 0 0 14.4 3C11.9 3 10 4.5 10 7.7v2.8H7V14h3v8z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.2 1 .47 1.4.9.4.4.7.8.9 1.4.17.4.36 1 .42 2.2.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.17-1 .36-2.2.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.8 3.8 0 0 1-1.4-.9 3.8 3.8 0 0 1-.9-1.4c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2m0 1.8c-3.1 0-3.5 0-4.7.07-.9.04-1.4.2-1.7.32-.43.17-.74.37-1.06.7-.32.31-.52.62-.69 1.05-.12.3-.28.8-.32 1.7C3.46 9 3.45 9.4 3.45 12s0 3 .07 4.2c.04.9.2 1.4.32 1.7.17.43.37.74.7 1.06.31.32.62.52 1.05.69.3.12.8.28 1.7.32 1.2.06 1.6.07 4.7.07s3.5 0 4.7-.07c.9-.04 1.4-.2 1.7-.32.43-.17.74-.37 1.06-.7.32-.31.52-.62.69-1.05.12-.3.28-.8.32-1.7.06-1.2.07-1.6.07-4.2s0-3-.07-4.2c-.04-.9-.2-1.4-.32-1.7a2.8 2.8 0 0 0-.7-1.06 2.8 2.8 0 0 0-1.05-.69c-.3-.12-.8-.28-1.7-.32C15.5 4 15.1 4 12 4m0 3.06A4.94 4.94 0 1 0 12 17a4.94 4.94 0 0 0 0-9.88m0 8.14A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4m5.13-8.34a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <a href="#about" data-scroll>About us</a>
+        <a href="#services" data-scroll>Services</a>
+        <a href="#lookbook" data-scroll>Lookbook</a>
+        <a href="#team" data-scroll>Stylists</a>
+        <a href="#locations" data-scroll>Locations</a>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon &nbsp; 9a to 6p</p>
+        <p>Tue to Fri &nbsp; 9a to 8p</p>
+        <p>Sat &nbsp; 9a to 6p</p>
+        <p>Sun &nbsp; 11a to 5p</p>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="tel:+18132356848">(813) 235 6848</a>
+        <a href="mailto:hello@jjosephsalon.com">hello@jjosephsalon.com</a>
+        <span class="footer__badge">Elite Redken Salon</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; <span id="yr">2026</span> J. Joseph Salon. All rights reserved.</span>
+      <span class="footer__credit">Crafted in Tampa Bay</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/ScrollToPlugin.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
